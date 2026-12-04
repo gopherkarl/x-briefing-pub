@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A learning journey through the pivots, failures, and architecture behind a local neural-symbolic daily photo pipeline.">
-<meta name="author" content="Karl and Shubham Mehrish">
+<meta name="author" content="Shubham Mehrish">
 <meta name="category" content="AI &amp; Mind">
 <title>The Daily Photo Pipeline: A Learning Journey Through Pivots and Refutations</title>
 <style>
@@ -18,7 +18,7 @@
 <a class="back-link" href="index.html">← Back to Briefing</a><div class="draft">Draft · not published</div><div class="overline">AI &amp; Mind</div>
 <h1 data-sync-id="sync-0">The Daily Photo Pipeline: A Learning Journey Through Pivots and Refutations</h1>
 <p class="subtitle" data-sync-id="sync-1">A small photography project became a record of how better explanations emerge: through failed crops, hallucinated scenes, model changes, skill updates, geometry, and criticism.</p>
-<div class="meta"><div><strong>Authors</strong>Karl and Shubham Mehrish</div><div><strong>Version</strong>Learning journey</div><div><strong>Read time</strong>15 min</div><div><strong>Status</strong>Local draft</div></div>
+<div class="meta"><div><strong>Author:</strong> Shubham Mehrish</div><div><strong>Writing Agent:</strong> Karl</div><div><strong>Version</strong>Learning journey</div><div><strong>Read time</strong>15 min</div><div><strong>Status</strong>Local draft</div></div>
 </div></section>
 <section class="light abstract-wrap"><div class="container"><div class="abstract"><div class="abstract-label">In brief</div><p data-sync-id="sync-2">When a wide photograph is placed on a tall phone screen, most of its horizontal content disappears. The daily photo pipeline learned to decide what should survive by combining neural perception, symbolic geometry, a written composition skill, independent grounding, display-aware profiles, graceful fallbacks, and explicit quality gates. The result is not an AI oracle. It is a chain of conjectures, measurements, criticisms, and evidence.</p></div></div></section>
 <section class="white"><div class="container body-copy"><h2 data-sync-id="sync-3">The problem</h2><p data-sync-id="sync-4">Every morning, one photograph from my collection appears on a small web page designed for my phone. Most source photographs are landscape images. The target display is a tall, narrow portrait screen. On an iPhone 17 Pro portrait viewport—402 × 874 CSS pixels—only about <strong>30.6% of a typical 3:2 source photograph's width</strong> is visible with <code>object-fit: cover</code>.</p><p data-sync-id="sync-5">The question is not simply how to resize the photograph. It is:</p><div class="callout">Which part of this photograph is the photograph?</div><p data-sync-id="sync-6">A person at the edge, a dog running through snow, a boy reaching toward the camera, a distant tower, or a bright horizon can all be lost by a careless crop. This project became a record of how each failure forced a better explanation.</p><h3 data-sync-id="sync-7">The design constraints</h3><p data-sync-id="sync-8">The system had to be local-first, inexpensive, reliable enough for an unattended 6:30 AM run, aware of portrait and landscape geometry, explicit about uncertainty, and auditable after the fact. Most importantly, it had to preserve the photograph's identity before adding context or drama.</p></div></section>

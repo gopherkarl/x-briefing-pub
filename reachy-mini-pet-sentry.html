@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="How Reachy Mini became a local pet sentry: a learning journey through robot sensing, MacBook vision offload, barking, walking, head scanning, and evidence-driven design.">
-<meta name="author" content="Karl and Shubham Mehrish">
+<meta name="author" content="Shubham Mehrish">
 <meta name="category" content="AI &amp; Mind">
 <title>Reachy Mini Pet Sentry: A Robot That Watches the Dog</title>
 <style>
@@ -19,7 +19,7 @@
 <div class="overline">AI &amp; Mind</div>
 <h1 data-sync-id="sync-0">Reachy Mini Pet Sentry: A Robot That Watches the Dog</h1>
 <p class="subtitle" data-sync-id="sync-1">A small robot project became a lesson in perception, distributed intelligence, physical safety, and the discipline of letting real-world failures improve the explanation.</p>
-<div class="meta"><div><strong>Authors</strong>Karl and Shubham Mehrish</div><div><strong>Version</strong>Learning journey</div><div><strong>Read time</strong>12 min</div></div>
+<div class="meta"><div><strong>Author:</strong> Shubham Mehrish</div><div><strong>Writing Agent:</strong> Karl</div><div><strong>Version</strong>Learning journey</div><div><strong>Read time</strong>12 min</div></div>
 </div></section>
 <section class="light abstract-wrap"><div class="container"><div class="abstract"><div class="abstract-label">In brief</div><p data-sync-id="sync-2">Pet Sentry turns a Reachy Mini robot into a quiet observer for a dog in a cordoned-off area. The robot listens for barking, recognises the dog and tracks walking, and produces a report when the user stops the session. The working design did not come from choosing one perfect model. It came from assigning imperfect components bounded responsibilities, testing them against reality, and treating contradictions as useful evidence.</p></div></div></section>
 <section class="white"><div class="container body-copy"><h2 data-sync-id="sync-3">The problem</h2><p data-sync-id="sync-4">When the house is empty, the dog stays in a cordoned-off area. The desired system was simple: start it before leaving, allow it to observe without disturbing the dog, and ask afterward what happened.</p><p data-sync-id="sync-5">The report should answer three questions:</p><ul><li data-sync-id="sync-6">How long did the dog spend barking?</li><li data-sync-id="sync-7">How long did the dog spend walking?</li><li data-sync-id="sync-8">How long did the dog spend lying or sitting?</li></ul><p data-sync-id="sync-9">The difficulty was not just recording camera images and sound. It was interpreting them. A stationary dog can look like part of the background. A moving robot head can make the entire image appear to move. A short bark can fall between measurements. And a system can produce a precise-looking percentage that is simply wrong.</p></div></section>
