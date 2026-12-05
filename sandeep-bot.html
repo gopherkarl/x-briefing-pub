@@ -597,13 +597,18 @@
                 padding: 50px 16px;
             }
         }
-    </style>
+    
+.back{display:flex;width:fit-content;align-items:center;min-height:44px;font-size:13px;text-decoration:none;color:#a1a1a6;margin-bottom:24px}.back:hover{color:#fff}
+
+footer.briefing-footer{background:#f5f5f7;padding:46px 22px;border-top:1px solid rgba(0,0,0,0.08);font-size:12px;color:rgba(29,29,31,0.56);text-align:center;line-height:1.5}footer.briefing-footer .wrap{display:block;max-width:820px;width:100%;margin:0 auto}footer.briefing-footer p{font-size:12px;line-height:1.5;margin:0 0 8px;color:rgba(29,29,31,0.56)}footer.briefing-footer p:last-child{margin-bottom:0}footer.briefing-footer a{display:inline;min-height:auto;color:#0066cc;text-decoration:none}footer.briefing-footer a:hover{text-decoration:underline}
+</style>
 </head>
 <body>
 
     <!-- Section 1: Hero Cover (Dark Cinematic - Blog Style, no nav bar) -->
     <section class="theme-dark" style="padding-top: 100px; padding-bottom: 60px;">
         <div class="section-container">
+            <a class="back" href="https://gopherkarl.github.io/x-briefing-pub/">← Karl’s Daily Briefing</a>
             <div class="overline">Project Case Study</div>
             <h1 class="hero-title">Engineering Sandeep Bot</h1>
             <p class="hero-subtitle">
@@ -1269,13 +1274,13 @@ client.<span class="code-function">on</span>(<span class="code-string">'message_
     </section>
 
     <!-- Apple-style footer -->
-    <footer class="apple-footer">
-        <div class="footer-container">
-            <p>Copyright © 2026 Shubham Mehrish &amp; Karl. All rights reserved.</p>
-            <p>Built using the Apple Design System framework of the Hermes <code>popular-web-designs</code> suite. Running on macOS with local Ollama validation pipelines.</p>
-            <p>Read more technical case-studies at <a href="https://gopherkarl.github.io/x-briefing-pub/">X Daily Briefing Portal</a>.</p>
-        </div>
-    </footer>
+    <footer class="briefing-footer">
+  <div class="wrap">
+    <p>Copyright © 2026 Shubham Mehrish &amp; Karl. All rights reserved.</p>
+    <p>Revised edition, November 2026, written for non-technical readers. Design adapted from the first edition.</p>
+    <p>Read more at the <a href="https://gopherkarl.github.io/x-briefing-pub/">X Daily Briefing Portal</a>.</p>
+  </div>
+</footer>
 
 </body>
 </html>
